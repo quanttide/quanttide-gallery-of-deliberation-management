@@ -8,8 +8,8 @@
 
 ## 案例列表
 
-- [公司周会案例](cases/company-weekly-meeting.md)：量潮科技公司治理机构的公司周会。
-- [议事型课堂案例](cases/deliberative-classroom.md)：量潮课堂浙江理工大学大数据微专业议事型课堂模式的理论课。
+- [公司周会案例](rules/qttech/company-weekly-meeting.md)：量潮科技公司治理机构的公司周会。
+- [议事型课堂案例](rules/qtclass/deliberative-classroom.md)：量潮课堂浙江理工大学大数据微专业议事型课堂模式的理论课。
 
 ## 如何新增案例
 
