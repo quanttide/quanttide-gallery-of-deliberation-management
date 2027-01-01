@@ -9,6 +9,7 @@
 ## [Unreleased]
 
 ### Added
+- 新增案例模板 `rules/_template.md`，README 的 archive 悬空引用改为指向领域仓 data/profile
 - 新增案例模板及两个案例初稿框架（公司周会、议事型课堂）
 
 ## [0.1.0] - 2026-08-04
